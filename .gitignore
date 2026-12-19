@@ -1,0 +1,6 @@
+__pycache__/
+localtest/
+stress/
+*.pyc
+.makefun/*
+!.makefun/owner.json
